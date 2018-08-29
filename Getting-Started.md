@@ -29,7 +29,7 @@ Create an `.eslintrc` with:
 {
   "parser": "babel-eslint",
   "rules": {
-    "flowtype-errors/show-errors": 2
+    "flowtype-errors/show-errors": "error"
   },
   "plugins": [
     "flowtype-errors"
